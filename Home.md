@@ -11,10 +11,11 @@ Other Python Libraries around
 | pygattlib | Central Only | Python C Module, using HCI API | https://bitbucket.org/OscarAcena/pygattlib |
 | gatt-python | Central Only | DBus | https://github.com/getsenic/gatt-python |
 | pygatt | Central Only  | 'gatttool' wrapper | https://github.com/peplin/pygatt |
-| pybluez | Central Only | BLE provided by 'pygattlib' [EXPERIMENTAL] | 
+| pybluez | Central Only | BLE provided by 'pygattlib' [EXPERIMENTAL] | https://github.com/karulis/pybluez |
 | adafruit | Central Only | DBus (Multi-OS) [INACTIVE] | https://github.com/adafruit/Adafruit_Python_BluefruitLE |
 | hcipy | All roles | Pure Python HCI | https://github.com/TheBubbleworks/python-hcipy |
 | pyble | Central | HCI | https://github.com/mzxu/pyble |
 | hci-protocol | Observer/Sniffer | HCI based on [Construct](https://en.wikipedia.org/wiki/Construct_(python_library)) | https://github.com/Jumperr-labs/hci-protocol |
 | pybluetooth | Central | Pure Python | https://github.com/pebble/pybluetooth |
 | ruuvitag-sensor | Observer | hcidump wrapper | https://github.com/ttu/ruuvitag-sensor |
+| BTZen | Central | BlueZ & asyncio | https://github.com/wrobell/btzen |
