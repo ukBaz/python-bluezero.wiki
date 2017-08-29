@@ -16,4 +16,5 @@ Other Python Libraries around
 | hcipy | All roles | Pure Python HCI | https://github.com/TheBubbleworks/python-hcipy |
 | pyble | Central | HCI | https://github.com/mzxu/pyble |
 | hci-protocol | Observer/Sniffer | HCI based on [Construct](https://en.wikipedia.org/wiki/Construct_(python_library)) | https://github.com/Jumperr-labs/hci-protocol |
-
+| pybluetooth | Central | Pure Python | https://github.com/pebble/pybluetooth |
+| ruuvitag-sensor | Observer | hcidump wrapper | https://github.com/ttu/ruuvitag-sensor |
