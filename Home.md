@@ -20,3 +20,4 @@ Other Python Libraries around
 | ruuvitag-sensor | Observer | hcidump wrapper | https://github.com/ttu/ruuvitag-sensor |
 | BTZen | Central | BlueZ & asyncio | https://github.com/wrobell/btzen |
 | BLE_HCI | Central and Peripheral | HCI | https://github.com/RedBearLab/BLE_HCI |
+| aioblescan | Observer | HCI and asyncio |https://github.com/frawau/aioblescan |
