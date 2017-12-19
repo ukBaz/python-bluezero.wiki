@@ -21,3 +21,4 @@ Other Python Libraries around
 | BTZen | Central | BlueZ & asyncio | https://github.com/wrobell/btzen |
 | BLE_HCI | Central and Peripheral | HCI | https://github.com/RedBearLab/BLE_HCI |
 | aioblescan | Observer | HCI and asyncio |https://github.com/frawau/aioblescan |
+|Bleson | All roles | HCI & cross platform | https://github.com/TheCellule/python-bleson |
