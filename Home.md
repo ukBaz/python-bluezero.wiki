@@ -6,7 +6,7 @@ Other Python Libraries around
 
 | Library  | Supporting Roles     | Tech | Library location                         |
 |----------|----------------------|------|------------------------------------------|
-| bluezero | Central & Peripheral | DBus | https://github.com/ukBaz/python-bluezero |
+| bluezero | Central, Peripheral, Observer & Broadcaster | DBus | https://github.com/ukBaz/python-bluezero |
 | bluepy   | Central & Peripheral | Custom binary helper | https://github.com/IanHarvey/bluepy |
 | pygattlib | Central Only | Python C Module, using HCI API | https://bitbucket.org/OscarAcena/pygattlib |
 | gatt-python | Central Only | DBus | https://github.com/getsenic/gatt-python |
@@ -24,3 +24,4 @@ Other Python Libraries around
 | Bleson | All roles | HCI & cross platform | https://github.com/TheCellule/python-bleson |
 | Beacontools | Observer | HCI BlueZ | https://github.com/citruz/beacontools |
 | Bluew | Central Only | DBus BlueZ | https://github.com/nullp0tr/bluew |
+| pybleno | peripheral only | HCI | https://github.com/Adam-Langley/pybleno |
