@@ -26,3 +26,4 @@ Other Python Libraries around
 | Bluew | Central Only | DBus BlueZ | https://github.com/nullp0tr/bluew |
 | pybleno | peripheral only | HCI | https://github.com/Adam-Langley/pybleno |
 | aioble | Central Only | Cross platform | https://github.com/detectlabs/aioble | 
+| bleak | Central Only | Cross platform | https://github.com/hbldh/bleak |
