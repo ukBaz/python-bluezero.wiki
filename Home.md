@@ -7,6 +7,7 @@ Other Python Libraries around
 | Library  | Supporting Roles     | Tech | Library location                         |
 |----------|----------------------|------|------------------------------------------|
 | bluezero | Central, Peripheral, Observer & Broadcaster | DBus | https://github.com/ukBaz/python-bluezero |
+| bluezero | Central Only | DBus | https://github.com/ukBaz/BLE_GATT|
 | bluepy   | Central & Peripheral | Custom binary helper | https://github.com/IanHarvey/bluepy |
 | pygattlib | Central Only | Python C Module, using HCI API | https://bitbucket.org/OscarAcena/pygattlib |
 | gatt-python | Central Only | DBus | https://github.com/getsenic/gatt-python |
