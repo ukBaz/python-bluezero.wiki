@@ -12,7 +12,7 @@ Other Python Libraries around
 | pygattlib | Central Only | Python C Module, using HCI API | https://bitbucket.org/OscarAcena/pygattlib |
 | gatt-python | Central Only | DBus | https://github.com/getsenic/gatt-python |
 | pygatt | Central Only  | 'gatttool' wrapper | https://github.com/peplin/pygatt |
-| pybluez | Central Only | BLE provided by 'pygattlib' [EXPERIMENTAL] | https://github.com/karulis/pybluez |
+| pybluez | Central Only | BLE provided by 'pygattlib' [EXPERIMENTAL] | https://github.com/pybluez/pybluez |
 | adafruit | Central Only | DBus (Multi-OS) [INACTIVE?] | https://github.com/adafruit/Adafruit_Python_BluefruitLE |
 | hcipy | All roles | Pure Python HCI | https://github.com/TheBubbleworks/python-hcipy |
 | pyble | Central | HCI | https://github.com/mzxu/pyble |
