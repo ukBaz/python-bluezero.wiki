@@ -6,8 +6,10 @@ Other Python Libraries around
 
 | Library  | Supporting Roles     | Tech | Library location                         |
 |----------|----------------------|------|------------------------------------------|
+| bleak | Central Only | Cross platform | https://github.com/hbldh/bleak |
+| bless | Peripheral | Cross platform | https://github.com/kevincar/bless|
 | bluezero | Central, Peripheral, Observer & Broadcaster | DBus | https://github.com/ukBaz/python-bluezero |
-| bluezero | Central Only | DBus | https://github.com/ukBaz/BLE_GATT|
+| BLE GATT | Central Only | DBus | https://github.com/ukBaz/BLE_GATT|
 | bluepy   | Central & Peripheral | Custom binary helper | https://github.com/IanHarvey/bluepy |
 | pygattlib | Central Only | Python C Module, using HCI API | https://bitbucket.org/OscarAcena/pygattlib |
 | gatt-python | Central Only | DBus | https://github.com/getsenic/gatt-python |
@@ -27,4 +29,3 @@ Other Python Libraries around
 | Bluew | Central Only | DBus BlueZ | https://github.com/nullp0tr/bluew |
 | pybleno | peripheral only | HCI | https://github.com/Adam-Langley/pybleno |
 | aioble | Central Only | Cross platform | https://github.com/detectlabs/aioble | 
-| bleak | Central Only | Cross platform | https://github.com/hbldh/bleak |
