@@ -29,3 +29,4 @@ Other Python Libraries around
 | Bluew | Central Only | DBus BlueZ | https://github.com/nullp0tr/bluew |
 | pybleno | peripheral only | HCI | https://github.com/Adam-Langley/pybleno |
 | aioble | Central Only | Cross platform | https://github.com/detectlabs/aioble | 
+| bumble | BLE and BR/EDR | HCI | https://github.com/google/bumble |
